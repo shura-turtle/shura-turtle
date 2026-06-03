@@ -1,29 +1,28 @@
-### 👾 gh0st69
+```
+ ██████╗ ██╗  ██╗ ██████╗ ███████╗████████╗ ██████╗  █████╗ 
+██╔════╝ ██║  ██║██╔═══██╗██╔════╝╚══██╔══╝██╔════╝ ██╔══██╗
+██║  ███╗███████║██║   ██║███████╗   ██║   ███████╗ ╚██████║
+██║   ██║██╔══██║██║   ██║╚════██║   ██║   ██╔═══██╗ ╚═══██║
+╚██████╔╝██║  ██║╚██████╔╝███████║   ██║   ╚██████╔╝ █████╔╝
+ ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝   ╚═╝    ╚═════╝  ╚════╝ 
+```
 
-> reverse engineer · security researcher · ctf player
+```
+~/whoami
+──────────────────────────────────
+name    gh0st69
+role    reverse engineer / ctf player
+focus   x64 RE · windows internals · binary exploitation
+status  [ cracking crackmes at 3am ]
+```
 
-Digging through binaries, breaking crackmes, and learning how things work under the hood.
-Currently exploring: **x64 RE** · **XOR encryption** · **Windows internals**
-
----
-
-**Tools & Skills**
-
-![Assembly](https://img.shields.io/badge/x64_Assembly-555?style=flat)
-![Ghidra](https://img.shields.io/badge/Ghidra-red?style=flat)
-![x64dbg](https://img.shields.io/badge/x64dbg-blue?style=flat)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![CTF](https://img.shields.io/badge/CTF_Player-black?style=flat)
-![Windows](https://img.shields.io/badge/Windows_Internals-0078D6?style=flat&logo=windows&logoColor=white)
-
----
-
-**Currently**
-
-- 🔍 Reading: *Reverse Engineering for Beginners* (Dennis Yurichev)
-- 🏴 Playing CTFs & crackmes
-- 🛠 Building writeup repo (coming soon)
-
----
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=shura-turtle&show_icons=true&theme=github_dark&hide_border=true)
+```
+~/tools --list
+```
+![x64 Assembly](https://img.shields.io/badge/x64_Assembly-89b4fa?style=flat-square&labelColor=1e2030)
+![Ghidra](https://img.shields.io/badge/Ghidra-f38ba8?style=flat-square&labelColor=1e2030)
+![x64dbg](https://img.shields.io/badge/x64dbg-fab387?style=flat-square&labelColor=1e2030)
+![Python](https://img.shields.io/badge/Python-a6e3a1?style=flat-square&labelColor=1e2030)
+![IDA Free](https://img.shields.io/badge/IDA_Free-cba6f7?style=flat-square&labelColor=1e2030)
+![pwntools](https://img.shields.io/badge/pwntools-89dceb?style=flat-square&labelColor=1e2030)
+![WinDbg](https://img.shields.io/badge/WinDbg-89b4fa?style=flat-square&labelColor=1e2030)
