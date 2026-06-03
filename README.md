@@ -13,7 +13,6 @@
 name    gh0st69
 role    reverse engineer / ctf player
 focus   x64 RE · windows internals · binary exploitation
-status  [ cracking crackmes at 3am ]
 ```
 
 ```
